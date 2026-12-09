@@ -1,0 +1,8 @@
+# Simulink tarafindan uretilen dosyalar (ga_pid.m modeli yeniden kurar)
+*.slx
+*.slxc
+slprj/
+# MATLAB gecici dosyalari
+*.asv
+*.autosave
+*.mex*
